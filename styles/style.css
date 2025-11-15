@@ -2322,5 +2322,14 @@ gap: 30px;
     color: var(--white-color);
 }
 
+@media (max-width : 450px) {
+
+    #top{
+        right: 20px;
+        bottom: 20px;
+    }
+    
+}
+
 
 
