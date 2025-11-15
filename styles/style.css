@@ -1186,8 +1186,14 @@ right: 40px;
 
     
  }
-  @media (max-width : 540px) {
-.resolution .container{
+  @media (max-width : 450px) {
+
+.resolution .sec-heading b{
+
+    font-size: 23px;
+}
+    .resolution .container{
+
     grid-template-columns: repeat(1 , 1fr);
 }
 
